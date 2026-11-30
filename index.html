@@ -1,686 +1,552 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>DEDIBOOBZ & DEDICUISSE — A2</title>
-
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Anton&display=swap');
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    background: #080808;
-    color: #fff;
-    font-family: 'Space Mono', monospace;
-}
-
-/* BANNIÈRE DISCORD */
-
-.discord-banner {
-    width: 100%;
-    background: #ff3030;
-    color: white;
-    padding: 13px 5%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 25px;
-    flex-wrap: wrap;
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 1px;
-    text-align: center;
-}
-
-.discord-banner a {
-    color: white;
-    text-decoration: none;
-    border: 1px solid white;
-    padding: 8px 13px;
-    transition: .2s;
-}
-
-.discord-banner a:hover {
-    background: white;
-    color: #ff3030;
-}
-
-/* NAVIGATION */
-
-header {
-    height: 75px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 7%;
-    border-bottom: 1px solid #292929;
-}
-
-.logo {
-    font-weight: bold;
-    letter-spacing: 3px;
-    color: #ff3030;
-}
-
-nav a {
-    color: #aaa;
-    text-decoration: none;
-    margin-left: 25px;
-    font-size: 12px;
-    transition: .2s;
-}
-
-nav a:hover {
-    color: #ff3030;
-}
-
-/* ACCUEIL */
-
-.hero {
-    min-height: 85vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 8%;
-    background:
-    radial-gradient(ellipse at 80% 50%, #300707 0%, transparent 55%);
-}
-
-.tag {
-    color: #ff3030;
-    font-size: 12px;
-    letter-spacing: 5px;
-    margin-bottom: 25px;
-}
-
-h1 {
-    font-family: 'Anton', sans-serif;
-    font-size: clamp(55px, 10vw, 125px);
-    line-height: .95;
-    text-transform: uppercase;
-}
-
-h1 span {
-    color: #ff3030;
-}
-
-.subtitle {
-    margin-top: 30px;
-    color: #888;
-    font-size: 13px;
-    line-height: 2;
-}
-
-/* BOUTONS */
-
-.buttons {
-    display: flex;
-    gap: 15px;
-    margin-top: 35px;
-    flex-wrap: wrap;
-}
-
-.btn {
-    padding: 15px 25px;
-    text-decoration: none;
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    border: 1px solid #ff3030;
-    color: white;
-    transition: .2s;
-}
-
-.btn.primary {
-    background: #ff3030;
-}
-
-.btn:hover {
-    background: white;
-    color: black;
-    border-color: white;
-}
-
-/* SECTIONS */
-
-section {
-    padding: 90px 8%;
-    border-top: 1px solid #222;
-}
-
-.section-title {
-    font-family: 'Anton', sans-serif;
-    font-size: 45px;
-    margin-bottom: 30px;
-}
-
-.section-title span {
-    color: #ff3030;
-}
-
-/* CARTES */
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-}
-
-.card {
-    background: #101010;
-    border: 1px solid #292929;
-    padding: 30px;
-    min-height: 160px;
-    transition: .2s;
-}
-
-.card:hover {
-    border-color: #ff3030;
-    transform: translateY(-5px);
-}
-
-.card h3 {
-    color: #ff3030;
-    margin-bottom: 15px;
-    font-size: 17px;
-}
-
-.card p {
-    color: #888;
-    font-size: 12px;
-    line-height: 1.8;
-}
-
-/* PIED DE PAGE */
-
-footer {
-    border-top: 1px solid #292929;
-    padding: 30px 8%;
-    color: #666;
-    font-size: 11px;
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-footer span {
-    color: #ff3030;
-}
-
-/* MOBILE */
-
-@media(max-width:600px) {
-    header {
-        padding: 0 5%;
-    }
-
-    nav a {
-        margin-left: 10px;
-        font-size: 10px;
-    }
-
-    section {
-        padding: 65px 6%;
-    }
-
-    .discord-banner {
-        gap: 12px;
-        font-size: 10px;
-    }
-
-    .hero {
-        min-height: 75vh;
-    }
-}
-
-/* PUBLICATIONS */
-.publish-intro { color:#888; font-size:12px; line-height:1.9; max-width:760px; margin:-10px 0 28px; }
-.publish-layout { display:grid; grid-template-columns:minmax(260px, .85fr) minmax(0, 1.15fr); gap:22px; align-items:start; }
-.publish-form, .publication { background:#101010; border:1px solid #292929; padding:24px; }
-.publish-form h3 { color:#ff3030; margin-bottom:18px; font-size:16px; }
-.field { display:flex; flex-direction:column; gap:8px; margin-bottom:15px; }
-.field label { color:#bbb; font-size:11px; letter-spacing:1px; }
-.field input, .field textarea, .field select { width:100%; background:#080808; color:#fff; border:1px solid #333; padding:12px; font:12px 'Space Mono',monospace; outline:none; }
-.field input:focus, .field textarea:focus, .field select:focus { border-color:#ff3030; }
-.field textarea { min-height:90px; resize:vertical; }
-.field input[type=file] { padding:9px; }
-.field small, .form-note { color:#777; font-size:10px; line-height:1.7; }
-.price-row { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-.publish-submit { width:100%; border:0; background:#ff3030; color:white; padding:14px; font:bold 11px 'Space Mono',monospace; letter-spacing:1px; cursor:pointer; }
-.publish-submit:hover { background:white; color:black; }
-.media-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:15px; }
-.publication { padding:0; overflow:hidden; }
-.publication-cover { width:100%; aspect-ratio:16/10; object-fit:cover; display:block; background:#1a1a1a; }
-.publication-body { padding:17px; }
-.publication h3 { color:#fff; font-size:14px; margin-bottom:8px; overflow-wrap:anywhere; }
-.publication-description { color:#999; font-size:11px; line-height:1.8; white-space:pre-wrap; overflow-wrap:anywhere; }
-.publication-meta { display:flex; justify-content:space-between; align-items:center; gap:10px; margin:14px 0; font-size:11px; }
-.publication-price { color:#ff4545; font-weight:bold; }
-.social-link { display:inline-block; color:white; border:1px solid #ff3030; padding:9px 11px; text-decoration:none; font-size:10px; }
-.social-link:hover { background:#ff3030; }
-.empty-state { color:#777; border:1px dashed #333; padding:25px; text-align:center; font-size:11px; line-height:1.8; }
-.preview-box { margin:8px 0 15px; border:1px dashed #444; padding:10px; color:#777; font-size:10px; }
-.preview-box img, .preview-box video { display:block; width:100%; max-height:180px; object-fit:contain; margin-top:8px; background:#080808; }
-@media(max-width:760px) { .publish-layout { grid-template-columns:1fr; } }
-
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#080808;color:#fff;font-family:'Space Mono',monospace}
+.discord-banner{width:100%;background:#ff8c00;color:#fff;padding:13px 5%;display:flex;align-items:center;justify-content:center;gap:25px;flex-wrap:wrap;font-size:11px;font-weight:bold;letter-spacing:1px;text-align:center}
+.discord-banner a{color:white;text-decoration:none;border:1px solid white;padding:8px 13px;transition:.2s}
+.discord-banner a:hover{background:white;color:#080808}
+header{min-height:75px;display:flex;align-items:center;justify-content:space-between;padding:15px 7%;border-bottom:1px solid #292929;gap:15px;flex-wrap:wrap}
+.logo{font-weight:bold;letter-spacing:3px;color:#ff8c00}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:#aaa;text-decoration:none;font-size:12px;transition:.2s}
+nav a:hover{color:#ff8c00}
+.hero{min-height:85vh;display:flex;flex-direction:column;justify-content:center;padding:8%;background:radial-gradient(ellipse at 80% 50%,#30200a 0%,transparent 55%)}
+.tag{color:#ff8c00;font-size:12px;letter-spacing:5px;margin-bottom:25px}
+h1{font-family:'Anton',sans-serif;font-size:clamp(55px,10vw,125px);line-height:.95;text-transform:uppercase}
+h1 span{color:#ff8c00}
+.subtitle{margin-top:30px;color:#888;font-size:13px;line-height:2}
+.buttons{display:flex;gap:15px;margin-top:35px;flex-wrap:wrap}
+.btn{padding:15px 25px;text-decoration:none;font-size:11px;font-weight:bold;letter-spacing:2px;border:1px solid #ff8c00;color:white;transition:.2s}
+.btn.primary{background:#ff8c00}
+.btn:hover{background:white;color:black;border-color:white}
+section{padding:90px 8%;border-top:1px solid #222}
+.section-title{font-family:'Anton',sans-serif;font-size:45px;margin-bottom:30px}
+.section-title span{color:#ff8c00}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#101010;border:1px solid #292929;padding:30px;min-height:160px;transition:.2s}
+.card:hover{border-color:#ff8c00;transform:translateY(-5px)}
+.card h3{color:#ff8c00;margin-bottom:15px;font-size:17px}
+.card p{color:#888;font-size:12px;line-height:1.8}
+footer{border-top:1px solid #292929;padding:30px 8%;color:#666;font-size:11px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px}
+footer span{color:#ff8c00}
+.publish-intro{color:#888;font-size:12px;line-height:1.9;max-width:760px;margin:-10px 0 28px}
+.publish-layout{display:grid;grid-template-columns:minmax(260px,.85fr) minmax(0,1.15fr);gap:22px;align-items:start}
+.publish-form,.account-box,.publication{background:#101010;border:1px solid #292929;padding:24px}
+.publish-form h3,.account-box h3{color:#ff8c00;margin-bottom:18px;font-size:16px}
+.field{display:flex;flex-direction:column;gap:8px;margin-bottom:15px}
+.field label{color:#bbb;font-size:11px;letter-spacing:1px}
+.field input,.field textarea,.field select,.account-box input{width:100%;background:#080808;color:#fff;border:1px solid #333;padding:12px;font:12px 'Space Mono',monospace;outline:none}
+.field input:focus,.field textarea:focus,.field select:focus,.account-box input:focus{border-color:#ff8c00}
+.field textarea{min-height:90px;resize:vertical}
+.field input[type=file]{padding:9px}
+.field small,.form-note{color:#777;font-size:10px;line-height:1.7}
+.publish-submit,.account-button{width:100%;border:0;background:#ff8c00;color:#fff;padding:14px;font:bold 11px 'Space Mono',monospace;letter-spacing:1px;cursor:pointer;margin-top:8px}
+.publish-submit:hover,.account-button:hover{background:white;color:black}
+.account-box{margin-bottom:22px}
+.account-box p{color:#aaa;font-size:11px;line-height:1.8;margin-bottom:12px}
+.account-box input{margin-bottom:10px}
+.account-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.account-actions .account-button{margin:0}
+#signOutButton{margin-top:12px}
+#authMessage{margin-top:12px;min-height:18px}
+.media-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:15px}
+.publication{padding:0;overflow:hidden}
+.publication-cover{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#1a1a1a}
+.publication-video{width:100%;display:block;background:#000;max-height:300px}
+.publication-body{padding:17px}
+.publication h3{color:#fff;font-size:14px;margin-bottom:8px;overflow-wrap:anywhere}
+.publication-description{color:#999;font-size:11px;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere}
+.publication-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:14px 0;font-size:11px}
+.publication-status{color:#ff8c00;font-weight:bold}
+.social-link{display:inline-block;color:white;border:1px solid #ff8c00;padding:9px 11px;text-decoration:none;font-size:10px;margin-top:10px}
+.social-link:hover{background:#ff8c00}
+.empty-state{color:#777;border:1px dashed #333;padding:25px;text-align:center;font-size:11px;line-height:1.8;grid-column:1/-1}
+.preview-box{margin:8px 0 15px;border:1px dashed #444;padding:10px;color:#777;font-size:10px}
+.preview-box img,.preview-box video{display:block;width:100%;max-height:180px;object-fit:contain;margin-top:8px;background:#080808}
+[hidden]{display:none!important}
+@media(max-width:760px){.publish-layout{grid-template-columns:1fr}}
+@media(max-width:600px){header{padding:15px 5%}nav{gap:12px}nav a{font-size:10px}section{padding:65px 6%}.discord-banner{gap:12px;font-size:10px}.hero{min-height:75vh}.section-title{font-size:38px}}
 </style>
 </head>
-
 <body>
-
-<!-- BANNIÈRE DISCORD -->
-
 <div class="discord-banner">
-    <span>✦ N'HÉSITEZ PAS À REJOINDRE POLYVALENT ✦</span>
-
-    <a href="https://discord.gg/Em3YqVmKNU"
-       target="_blank"
-       rel="noopener noreferrer">
-       REJOINDRE LE DISCORD →
-    </a>
+  <span>✦ N'HÉSITEZ PAS À REJOINDRE POLYVALENT ✦</span>
+  <a href="https://discord.gg/Em3YqVmKNU" target="_blank" rel="noopener noreferrer">REJOINDRE LE DISCORD →</a>
 </div>
-
-<!-- NAVIGATION -->
-
 <header>
-    <div class="logo">A2®</div>
-
-    <nav>
-        <a href="#home">ACCUEIL</a>
-        <a href="#about">À PROPOS</a>
-        <a href="#team">ÉQUIPE</a>
-        <a href="#publications">PUBLICATIONS</a>
-    </nav>
+  <div class="logo">A2®</div>
+  <nav>
+    <a href="#home">ACCUEIL</a><a href="#about">À PROPOS</a><a href="#team">ÉQUIPE</a><a href="#publications">PUBLICATIONS</a>
+  </nav>
 </header>
-
 <main>
-
-<!-- ACCUEIL -->
-
 <div class="hero" id="home">
-
-    <div class="tag">/// PROJET SOUTERRAIN</div>
-
-    <h1>
-        DEDIBOOBZ<br>
-        <span>& DEDICUISSE</span>
-    </h1>
-
-    <p class="subtitle">
-        UN PROJET INDÉPENDANT PAR A2 & GOG UHQ.
-        <br>AUCUNE RÈGLE. JUSTE LA CULTURE.
-    </p>
-
-    <div class="buttons">
-        <a href="#about" class="btn primary">
-            DÉCOUVRIR LE PROJET
-        </a>
-
-        <a href="#team" class="btn">
-            L'ÉQUIPE
-        </a>
-    </div>
-
+  <div class="tag">/// PROJET SOUTERRAIN</div>
+  <h1>DEDIBOOBZ<br><span>& DEDICUISSE</span></h1>
+  <p class="subtitle">UN PROJET INDÉPENDANT PAR A2 & GOG UHQ.<br>UNIVERS CRÉATIF. COMMUNAUTÉ.</p>
+  <div class="buttons">
+    <a href="#about" class="btn primary">DÉCOUVRIR LE PROJET</a>
+    <a href="#team" class="btn">L'ÉQUIPE</a>
+  </div>
 </div>
-
-<!-- À PROPOS -->
-
 <section id="about">
-
-    <div class="section-title">
-        LE <span>PROJET.</span>
-    </div>
-
-    <div class="cards">
-
-        <div class="card">
-            <h3>01 / IDENTITÉ</h3>
-            <p>
-                DEDIBOOBZ & DEDICUISSE.
-                Un projet indépendant avec
-                une identité underground.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>02 / CULTURE</h3>
-            <p>
-                Un univers sombre, minimaliste
-                et inspiré de la culture
-                d'Internet.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>03 / COMMUNAUTÉ</h3>
-            <p>
-                Un projet construit autour
-                de ses créateurs et de
-                sa communauté.
-            </p>
-        </div>
-
-    </div>
-
+  <div class="section-title">LE <span>PROJET.</span></div>
+  <div class="cards">
+    <div class="card"><h3>01 / IDENTITÉ</h3><p>Un projet indépendant avec une identité underground.</p></div>
+    <div class="card"><h3>02 / CULTURE</h3><p>Un univers sombre, minimaliste et inspiré de la culture d'Internet.</p></div>
+    <div class="card"><h3>03 / COMMUNAUTÉ</h3><p>Un projet construit autour de ses créateurs et de sa communauté.</p></div>
+  </div>
 </section>
-
-
-<!-- PUBLICATIONS -->
 <section id="publications">
-    <div class="section-title">LES <span>PUBLICATIONS.</span></div>
-    <p class="publish-intro">
-        Partage des photos et vidéos légales et non explicites. Choisis une couverture,
-        ajoute une description et indique si ta publication est gratuite ou affichée à un prix.
-    </p>
-
-    <div class="publish-layout">
-        <form class="publish-form" id="publicationForm">
-            <h3>＋ AJOUTER UNE PUBLICATION</h3>
-
-            <div class="field">
-                <label for="mediaFile">PHOTO OU VIDÉO À PUBLIER *</label>
-                <input id="mediaFile" type="file" accept="image/*,video/*" required>
-                <small>Formats image et vidéo courants. Fichier utilisé uniquement pour cet aperçu de démonstration.</small>
-            </div>
-
-            <div class="field">
-                <label for="coverFile">CHOISIR MON APERÇU / MA COUVERTURE</label>
-                <input id="coverFile" type="file" accept="image/*">
-                <small>Facultatif : choisis une image différente pour illustrer ta publication.</small>
-            </div>
-
-            <div class="preview-box" id="previewBox">L'aperçu de ta publication apparaîtra ici.</div>
-
-            <div class="field">
-                <label for="postTitle">TITRE *</label>
-                <input id="postTitle" type="text" maxlength="80" placeholder="Titre de la publication" required>
-            </div>
-
-            <div class="field">
-                <label for="postDescription">DESCRIPTION</label>
-                <textarea id="postDescription" maxlength="600" placeholder="Présente ta photo ou vidéo..."></textarea>
-            </div>
-
-            <div class="price-row">
-                <div class="field">
-                    <label for="postType">TYPE</label>
-                    <select id="postType">
-                        <option value="free">Gratuit</option>
-                        <option value="paid">Payant (prix affiché)</option>
-                    </select>
-                </div>
-                <div class="field" id="priceField" hidden>
-                    <label for="postPrice">PRIX (€)</label>
-                    <input id="postPrice" type="number" min="0.50" max="999" step="0.50" placeholder="Ex. 5">
-                </div>
-            </div>
-
-            <div class="field">
-                <label for="socialPlatform">RÉSEAU SOCIAL</label>
-                <select id="socialPlatform">
-                    <option value="">Aucun</option>
-                    <option>Instagram</option>
-                    <option>TikTok</option>
-                    <option>Snapchat</option>
-                    <option>X</option>
-                    <option>YouTube</option>
-                    <option>Autre</option>
-                </select>
-            </div>
-
-            <div class="field">
-                <label for="socialUrl">LIEN DU PROFIL</label>
-                <input id="socialUrl" type="url" placeholder="https://...">
-            </div>
-
-            <button class="publish-submit" type="submit">PUBLIER L'APERÇU</button>
-            <p class="form-note" style="margin-top:12px">
-                Démonstration : le prix est uniquement affiché, aucun paiement n'est effectué.
-                Les fichiers ne sont pas envoyés sur un serveur et les publications ne sont visibles
-                que dans cette session du navigateur. Ne partage pas d'informations personnelles.
-            </p>
-        </form>
-
-        <div>
-            <h3 style="font-size:14px; margin-bottom:15px; color:#ff3030;">GALERIE DES PUBLICATIONS</h3>
-            <div class="media-grid" id="mediaGrid">
-                <div class="empty-state" id="emptyState">
-                    Aucune publication pour le moment.<br>
-                    Utilise le formulaire pour créer un aperçu.
-                </div>
-            </div>
-        </div>
+  <div class="section-title">LES <span>PUBLICATIONS.</span></div>
+  <p class="publish-intro">Découvre les photos et vidéos de création légales et non explicites publiées par la communauté. Les publications sont visibles après validation.</p>
+  <div class="account-box">
+    <h3>MON COMPTE CRÉATEUR</h3>
+    <p id="accountStatus">Connecte-toi ou crée un compte pour pouvoir publier. La galerie reste accessible sans compte.</p>
+    <div id="authForms">
+      <input id="authEmail" type="email" autocomplete="email" placeholder="Adresse email" required>
+      <input id="authPassword" type="password" autocomplete="new-password" minlength="8" placeholder="Mot de passe (8 caractères minimum)" required>
+      <div class="account-actions">
+        <button class="account-button" type="button" id="signUpButton">CRÉER UN COMPTE</button>
+        <button class="account-button" type="button" id="signInButton">SE CONNECTER</button>
+      </div>
     </div>
+    <button class="account-button" type="button" id="signOutButton" hidden>SE DÉCONNECTER</button>
+    <p id="authMessage" role="status" aria-live="polite"></p>
+  </div>
+  <div class="publish-layout">
+    <form class="publish-form" id="publicationForm" hidden>
+      <h3>＋ AJOUTER UNE PUBLICATION</h3>
+      <div class="field">
+        <label for="mediaFile">PHOTO OU VIDÉO À PUBLIER *</label>
+        <input id="mediaFile" type="file" accept="image/jpeg,image/png,image/webp,video/mp4,video/webm" required>
+        <small>JPG, PNG, WebP, MP4 ou WebM. 50 Mo maximum. Publie uniquement des médias que tu as le droit de partager.</small>
+      </div>
+      <div class="field">
+        <label for="coverFile">COUVERTURE (FACULTATIF)</label>
+        <input id="coverFile" type="file" accept="image/jpeg,image/png,image/webp">
+        <small>Image JPG, PNG ou WebP, 10 Mo maximum.</small>
+      </div>
+      <div class="preview-box" id="previewBox">L'aperçu apparaîtra ici.</div>
+      <div class="field">
+        <label for="postTitle">TITRE *</label>
+        <input id="postTitle" type="text" maxlength="80" placeholder="Titre de la publication" required>
+      </div>
+      <div class="field">
+        <label for="postDescription">DESCRIPTION</label>
+        <textarea id="postDescription" maxlength="600" placeholder="Présente ta création..."></textarea>
+      </div>
+      <div class="field">
+        <label for="socialUrl">LIEN PUBLIC (FACULTATIF)</label>
+        <input id="socialUrl" type="url" maxlength="500" placeholder="https://...">
+      </div>
+      <button class="publish-submit" id="publishButton" type="submit">ENVOYER POUR VALIDATION</button>
+      <p class="form-note" style="margin-top:12px">Chaque publication est d'abord en attente de validation. Elle ne sera visible dans la galerie qu'après approbation. Aucun paiement n'est traité sur ce site.</p>
+      <p class="form-note" id="publishMessage" role="status" aria-live="polite"></p>
+    </form>
+    <div>
+      <h3 style="font-size:14px;margin-bottom:15px;color:#ff8c00">GALERIE DES PUBLICATIONS</h3>
+      <div class="media-grid" id="mediaGrid"><div class="empty-state">Chargement des publications...</div></div>
+    </div>
+  </div>
 </section>
-
-<!-- ÉQUIPE -->
-
 <section id="team">
-
-    <div class="section-title">
-        LES <span>CRÉATEURS.</span>
-    </div>
-
-    <div class="cards">
-
-        <div class="card">
-            <h3>@A2</h3>
-            <p>FONDATEUR / DIRECTION CRÉATIVE</p>
-        </div>
-
-        <div class="card">
-            <h3>GOG UHQ</h3>
-            <p>COFONDATEUR / ÉQUIPE DU PROJET</p>
-        </div>
-
-    </div>
-
+  <div class="section-title">LES <span>CRÉATEURS.</span></div>
+  <div class="cards">
+    <div class="card"><h3>@A2</h3><p>FONDATEUR / DIRECTION CRÉATIVE</p></div>
+    <div class="card"><h3>GOG UHQ</h3><p>COFONDATEUR / ÉQUIPE DU PROJET</p></div>
+  </div>
 </section>
-
 </main>
+<footer><div>© 2026 <span>A2 & GOG UHQ</span></div><div>DEDIBOOBZ & DEDICUISSE</div></footer>
 
-<!-- PIED DE PAGE -->
-
-<footer>
-    <div>© 2026 <span>A2 & GOG UHQ</span></div>
-    <div>DEDIBOOBZ & DEDICUISSE</div>
-</footer>
-
+<!-- SUPABASE : remplace uniquement les deux valeurs ci-dessous -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-    const SUPABASE_URL = "https://ucmnrajysgugrtwqjgme.supabase.co/rest/v1/";
-const SUPABASE_KEY = "sb_publishable_LQHrx9LXymqKBelgQuJUjg_eJ9nYy-9";
-
-const supabaseClient = window.supabase.createClient(
-    SUPABASE_URL,
-    SUPABASE_KEY
-);
 (() => {
-    const form = document.getElementById('publicationForm');
-    const mediaInput = document.getElementById('mediaFile');
-    const coverInput = document.getElementById('coverFile');
-    const previewBox = document.getElementById('previewBox');
-    const typeSelect = document.getElementById('postType');
-    const priceField = document.getElementById('priceField');
-    const priceInput = document.getElementById('postPrice');
-    const grid = document.getElementById('mediaGrid');
-    const emptyState = document.getElementById('emptyState');
+  "use strict";
 
-    let mediaUrl = '';
-    let coverUrl = '';
+  // 1) COLLE ICI L'URL DU PROJET SUPABASE
+  const SUPABASE_URL = "https://ucmnrajysgugrtwqjgme.supabase.co/rest/v1/";
 
-    function updatePriceField() {
-        const paid = typeSelect.value === 'paid';
-        priceField.hidden = !paid;
-        priceInput.required = paid;
+  // 2) COLLE ICI TA CLE PUBLISHABLE (sb_publishable_...)
+  // Ne mets JAMAIS une clé sb_secret_ ou service_role dans ce fichier.
+  const SUPABASE_KEY = "sb_publishable_LQHrx9LXymqKBelgQuJUjg_eJ9nYy-9";
+
+  const BUCKET = "publications";
+  const MAX_MEDIA_SIZE = 50 * 1024 * 1024;
+  const MAX_COVER_SIZE = 10 * 1024 * 1024;
+  const ALLOWED_MEDIA = ["image/jpeg", "image/png", "image/webp", "video/mp4", "video/webm"];
+  const ALLOWED_COVERS = ["image/jpeg", "image/png", "image/webp"];
+
+  const $ = (id) => document.getElementById(id);
+  const authForms = $("authForms");
+  const accountStatus = $("accountStatus");
+  const authMessage = $("authMessage");
+  const signOutButton = $("signOutButton");
+  const publicationForm = $("publicationForm");
+  const publishMessage = $("publishMessage");
+  const publishButton = $("publishButton");
+  const mediaGrid = $("mediaGrid");
+  const mediaInput = $("mediaFile");
+  const coverInput = $("coverFile");
+  const previewBox = $("previewBox");
+
+  let client = null;
+  let currentUser = null;
+  let mediaPreviewUrl = null;
+  let coverPreviewUrl = null;
+
+  function say(element, message) {
+    element.textContent = message;
+  }
+
+  function validConfig() {
+    return SUPABASE_URL.startsWith("https://")
+      && SUPABASE_KEY.length > 20
+      && !SUPABASE_URL.includes("COLLE_ICI")
+      && !SUPABASE_KEY.includes("COLLE_ICI");
+  }
+
+  function safeFileName(name) {
+    const cleaned = name.normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-zA-Z0-9._-]/g, "_").slice(-100);
+    return cleaned || "fichier";
+  }
+
+  function makeId() {
+    if (window.crypto && typeof window.crypto.randomUUID === "function") return window.crypto.randomUUID();
+    return Date.now().toString(36) + "-" + Math.random().toString(36).slice(2);
+  }
+
+  function revokePreviews() {
+    if (mediaPreviewUrl) URL.revokeObjectURL(mediaPreviewUrl);
+    if (coverPreviewUrl) URL.revokeObjectURL(coverPreviewUrl);
+    mediaPreviewUrl = null;
+    coverPreviewUrl = null;
+  }
+
+  function updatePreview() {
+    revokePreviews();
+    const media = mediaInput.files && mediaInput.files[0];
+    const cover = coverInput.files && coverInput.files[0];
+    if (!media) {
+      previewBox.textContent = "L'aperçu apparaîtra ici.";
+      return;
+    }
+    if (!ALLOWED_MEDIA.includes(media.type) || media.size > MAX_MEDIA_SIZE) {
+      previewBox.textContent = "Format non autorisé ou fichier supérieur à 50 Mo.";
+      mediaInput.value = "";
+      return;
+    }
+    if (cover && (!ALLOWED_COVERS.includes(cover.type) || cover.size > MAX_COVER_SIZE)) {
+      previewBox.textContent = "La couverture doit être JPG, PNG ou WebP et faire 10 Mo maximum.";
+      coverInput.value = "";
+      return;
+    }
+    mediaPreviewUrl = URL.createObjectURL(media);
+    if (cover) coverPreviewUrl = URL.createObjectURL(cover);
+    const chosenUrl = coverPreviewUrl || mediaPreviewUrl;
+    const visual = document.createElement(cover || media.type.startsWith("image/") ? "img" : "video");
+    visual.src = chosenUrl;
+    visual.alt = "Aperçu de la création";
+    if (visual.tagName === "VIDEO") {
+      visual.controls = true;
+      visual.muted = true;
+    }
+    previewBox.replaceChildren(document.createTextNode("Aperçu :"), visual);
+  }
+
+  async function getSignedUrl(path) {
+    if (!path) return null;
+    const { data, error } = await client.storage.from(BUCKET).createSignedUrl(path, 3600);
+    if (error) {
+      console.warn("Impossible de charger un média :", error.message);
+      return null;
+    }
+    return data.signedUrl;
+  }
+
+  async function loadGallery() {
+    mediaGrid.replaceChildren();
+    const { data, error } = await client.from("publications")
+      .select("id,title,description,media_type,media_path,preview_path,social_url,created_at")
+      .eq("status", "approved")
+      .order("created_at", { ascending: false });
+
+    if (error) {
+      const message = document.createElement("div");
+      message.className = "empty-state";
+      message.textContent = "Impossible de charger la galerie pour le moment.";
+      mediaGrid.appendChild(message);
+      console.error("Erreur galerie :", error.message);
+      return;
     }
 
-    function clearPreviewUrls() {
-        if (mediaUrl) URL.revokeObjectURL(mediaUrl);
-        if (coverUrl) URL.revokeObjectURL(coverUrl);
-        mediaUrl = '';
-        coverUrl = '';
+    if (!data || data.length === 0) {
+      const empty = document.createElement("div");
+      empty.className = "empty-state";
+      empty.textContent = "Aucune publication validée pour le moment.";
+      mediaGrid.appendChild(empty);
+      return;
     }
 
-    function renderInputPreview() {
-        clearPreviewUrls();
-        const media = mediaInput.files[0];
-        const cover = coverInput.files[0];
+    for (const post of data) {
+      const mediaUrl = await getSignedUrl(post.media_path);
+      const coverUrl = post.preview_path ? await getSignedUrl(post.preview_path) : null;
+      if (!mediaUrl) continue;
 
-        if (!media) {
-            previewBox.textContent = "L'aperçu de ta publication apparaîtra ici.";
-            return;
+      const article = document.createElement("article");
+      article.className = "publication";
+
+      if (post.media_type === "video") {
+        if (coverUrl) {
+          const image = document.createElement("img");
+          image.className = "publication-cover";
+          image.src = coverUrl;
+          image.alt = "Couverture de " + post.title;
+          article.appendChild(image);
         }
-        if (!media.type.startsWith('image/') && !media.type.startsWith('video/')) {
-            previewBox.textContent = "Choisis un fichier image ou vidéo valide.";
-            return;
-        }
-        if (media.size > 100 * 1024 * 1024 || (cover && cover.size > 15 * 1024 * 1024)) {
-            previewBox.textContent = "Fichier trop volumineux : média 100 Mo maximum, couverture 15 Mo maximum.";
-            mediaInput.value = '';
-            coverInput.value = '';
-            return;
-        }
+        const video = document.createElement("video");
+        video.className = "publication-video";
+        video.src = mediaUrl;
+        video.controls = true;
+        video.preload = "metadata";
+        article.appendChild(video);
+      } else {
+        const image = document.createElement("img");
+        image.className = "publication-cover";
+        image.src = coverUrl || mediaUrl;
+        image.alt = "Image : " + post.title;
+        article.appendChild(image);
+      }
 
-        mediaUrl = URL.createObjectURL(media);
-        if (cover && cover.type.startsWith('image/')) coverUrl = URL.createObjectURL(cover);
+      const body = document.createElement("div");
+      body.className = "publication-body";
+      const title = document.createElement("h3");
+      title.textContent = post.title || "Sans titre";
+      const description = document.createElement("p");
+      description.className = "publication-description";
+      description.textContent = post.description || "Aucune description.";
+      const meta = document.createElement("div");
+      meta.className = "publication-meta";
+      const kind = document.createElement("span");
+      kind.textContent = post.media_type === "video" ? "VIDÉO" : "PHOTO";
+      const status = document.createElement("span");
+      status.className = "publication-status";
+      status.textContent = "VALIDÉ";
+      meta.append(kind, status);
+      body.append(title, description, meta);
 
-        const visualUrl = coverUrl || mediaUrl;
-        const visual = document.createElement(coverUrl || media.type.startsWith('image/') ? 'img' : 'video');
-        visual.src = visualUrl;
-        if (visual.tagName === 'VIDEO') {
-            visual.muted = true;
-            visual.controls = true;
-        }
-        visual.alt = "Aperçu de la publication";
-        previewBox.replaceChildren(document.createTextNode(coverUrl ? "Couverture personnalisée sélectionnée :" : "Aperçu du média :"), visual);
-    }
-
-    typeSelect.addEventListener('change', updatePriceField);
-    mediaInput.addEventListener('change', renderInputPreview);
-    coverInput.addEventListener('change', renderInputPreview);
-    updatePriceField();
-
-    form.addEventListener('submit', (event) => {
-        event.preventDefault();
-
-        const media = mediaInput.files[0];
-        if (!media) {
-            alert("Ajoute une photo ou une vidéo.");
-            return;
-        }
-        if (!media.type.startsWith('image/') && !media.type.startsWith('video/')) {
-            alert("Le fichier doit être une image ou une vidéo.");
-            return;
-        }
-
-        const title = document.getElementById('postTitle').value.trim();
-        const description = document.getElementById('postDescription').value.trim();
-        const paid = typeSelect.value === 'paid';
-        const price = Number(priceInput.value);
-        const platform = document.getElementById('socialPlatform').value;
-        const rawSocialUrl = document.getElementById('socialUrl').value.trim();
-
-        if (!title) {
-            alert("Ajoute un titre.");
-            return;
-        }
-        if (paid && (!Number.isFinite(price) || price < 0.5 || price > 999)) {
-            alert("Indique un prix entre 0,50 € et 999 €.");
-            return;
-        }
-
-        let socialUrl = '';
-        if (rawSocialUrl) {
-            try {
-                const parsed = new URL(rawSocialUrl);
-                if (!['http:', 'https:'].includes(parsed.protocol)) throw new Error('URL non autorisée');
-                socialUrl = parsed.href;
-            } catch {
-                alert("Ajoute un lien de profil valide commençant par https:// ou http://.");
-                return;
-            }
-        }
-
-        const card = document.createElement('article');
-        card.className = 'publication';
-
-        const cover = coverInput.files[0];
-        const cardCoverUrl = cover && cover.type.startsWith('image/')
-            ? URL.createObjectURL(cover)
-            : URL.createObjectURL(media);
-
-        const image = document.createElement('img');
-        image.className = 'publication-cover';
-        image.src = cardCoverUrl;
-        image.alt = "Couverture : " + title;
-        card.appendChild(image);
-
-        const body = document.createElement('div');
-        body.className = 'publication-body';
-
-        const heading = document.createElement('h3');
-        heading.textContent = title;
-        body.appendChild(heading);
-
-        const desc = document.createElement('p');
-        desc.className = 'publication-description';
-        desc.textContent = description || "Aucune description.";
-        body.appendChild(desc);
-
-        const meta = document.createElement('div');
-        meta.className = 'publication-meta';
-        const kind = document.createElement('span');
-        kind.textContent = media.type.startsWith('video/') ? 'VIDÉO' : 'PHOTO';
-        const amount = document.createElement('span');
-        amount.className = 'publication-price';
-        amount.textContent = paid ? price.toFixed(2).replace('.', ',') + ' €' : 'GRATUIT';
-        meta.append(kind, amount);
-        body.appendChild(meta);
-
-        if (platform || socialUrl) {
-            const socialInfo = document.createElement('p');
-            socialInfo.className = 'publication-description';
-            socialInfo.style.marginBottom = '12px';
-            socialInfo.textContent = platform ? 'Réseau : ' + platform : 'Profil social';
-            body.appendChild(socialInfo);
-        }
-
-        if (socialUrl) {
-            const link = document.createElement('a');
-            link.className = 'social-link';
-            link.href = socialUrl;
-            link.target = '_blank';
-            link.rel = 'noopener noreferrer';
-            link.textContent = 'VOIR LE PROFIL DU VENDEUR →';
+      if (post.social_url) {
+        try {
+          const parsed = new URL(post.social_url);
+          if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+            const link = document.createElement("a");
+            link.className = "social-link";
+            link.href = parsed.href;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "VOIR LE LIEN →";
             body.appendChild(link);
-        }
+          }
+        } catch (_) {}
+      }
+      article.appendChild(body);
+      mediaGrid.appendChild(article);
+    }
+    if (!mediaGrid.children.length) {
+      const empty = document.createElement("div");
+      empty.className = "empty-state";
+      empty.textContent = "Aucune publication disponible.";
+      mediaGrid.appendChild(empty);
+    }
+  }
 
-        card.appendChild(body);
-        if (emptyState) emptyState.remove();
-        grid.prepend(card);
+  function showSession(session) {
+    currentUser = session && session.user ? session.user : null;
+    const loggedIn = Boolean(currentUser);
+    authForms.hidden = loggedIn;
+    signOutButton.hidden = !loggedIn;
+    publicationForm.hidden = !loggedIn;
+    accountStatus.textContent = loggedIn
+      ? "Connecté : " + currentUser.email + ". Tu peux envoyer une création pour validation."
+      : "Connecte-toi ou crée un compte pour pouvoir publier. La galerie reste accessible sans compte.";
+    if (!loggedIn) say(publishMessage, "");
+  }
 
-        form.reset();
-        updatePriceField();
-        clearPreviewUrls();
-        previewBox.textContent = "L'aperçu de ta publication apparaîtra ici.";
+  async function signUp() {
+    const email = $("authEmail").value.trim();
+    const password = $("authPassword").value;
+    if (!email || password.length < 8) {
+      say(authMessage, "Entre une adresse email et un mot de passe de 8 caractères minimum.");
+      return;
+    }
+    say(authMessage, "Création du compte...");
+    const { data, error } = await client.auth.signUp({
+      email,
+      password,
+      options: { emailRedirectTo: window.location.origin }
     });
+    if (error) {
+      say(authMessage, "Erreur : " + error.message);
+      return;
+    }
+    if (data.session) {
+      say(authMessage, "Compte créé et connecté.");
+    } else {
+      say(authMessage, "Compte créé. Vérifie ta boîte mail pour confirmer ton adresse avant de te connecter.");
+    }
+  }
+
+  async function signIn() {
+    const email = $("authEmail").value.trim();
+    const password = $("authPassword").value;
+    if (!email || !password) {
+      say(authMessage, "Entre ton adresse email et ton mot de passe.");
+      return;
+    }
+    say(authMessage, "Connexion...");
+    const { error } = await client.auth.signInWithPassword({ email, password });
+    say(authMessage, error ? "Erreur : " + error.message : "Connexion réussie.");
+  }
+
+  async function signOut() {
+    const { error } = await client.auth.signOut();
+    say(authMessage, error ? "Erreur : " + error.message : "Déconnexion effectuée.");
+  }
+
+  async function submitPublication(event) {
+    event.preventDefault();
+    if (!currentUser) {
+      say(publishMessage, "Connecte-toi pour publier.");
+      return;
+    }
+
+    const media = mediaInput.files && mediaInput.files[0];
+    const cover = coverInput.files && coverInput.files[0];
+    const title = $("postTitle").value.trim();
+    const description = $("postDescription").value.trim();
+    const rawSocialUrl = $("socialUrl").value.trim();
+
+    if (!media || !ALLOWED_MEDIA.includes(media.type) || media.size > MAX_MEDIA_SIZE) {
+      say(publishMessage, "Choisis une image ou vidéo autorisée de 50 Mo maximum.");
+      return;
+    }
+    if (cover && (!ALLOWED_COVERS.includes(cover.type) || cover.size > MAX_COVER_SIZE)) {
+      say(publishMessage, "La couverture doit être JPG, PNG ou WebP et faire 10 Mo maximum.");
+      return;
+    }
+    if (!title) {
+      say(publishMessage, "Ajoute un titre.");
+      return;
+    }
+
+    let socialUrl = null;
+    if (rawSocialUrl) {
+      try {
+        const parsed = new URL(rawSocialUrl);
+        if (!["http:", "https:"].includes(parsed.protocol)) throw new Error();
+        socialUrl = parsed.href;
+      } catch (_) {
+        say(publishMessage, "Le lien doit commencer par https:// ou http://.");
+        return;
+      }
+    }
+
+    publishButton.disabled = true;
+    publishButton.textContent = "ENVOI EN COURS...";
+    say(publishMessage, "Envoi du média...");
+
+    const mediaPath = currentUser.id + "/" + makeId() + "-" + safeFileName(media.name);
+    let coverPath = null;
+    const uploadedPaths = [];
+
+    try {
+      const mediaUpload = await client.storage.from(BUCKET).upload(mediaPath, media, {
+        cacheControl: "3600",
+        contentType: media.type,
+        upsert: false
+      });
+      if (mediaUpload.error) throw mediaUpload.error;
+      uploadedPaths.push(mediaPath);
+
+      if (cover) {
+        coverPath = currentUser.id + "/" + makeId() + "-" + safeFileName(cover.name);
+        const coverUpload = await client.storage.from(BUCKET).upload(coverPath, cover, {
+          cacheControl: "3600",
+          contentType: cover.type,
+          upsert: false
+        });
+        if (coverUpload.error) throw coverUpload.error;
+        uploadedPaths.push(coverPath);
+      }
+
+      const { error: insertError } = await client.from("publications").insert({
+        user_id: currentUser.id,
+        title,
+        description,
+        media_type: media.type.startsWith("video/") ? "video" : "image",
+        media_path: mediaPath,
+        preview_path: coverPath,
+        social_url: socialUrl,
+        price_type: "free",
+        price_amount: null,
+        status: "pending"
+      });
+      if (insertError) throw insertError;
+
+      publicationForm.reset();
+      revokePreviews();
+      previewBox.textContent = "L'aperçu apparaîtra ici.";
+      say(publishMessage, "Publication envoyée ! Elle est en attente de validation.");
+    } catch (error) {
+      if (uploadedPaths.length) {
+        const { error: cleanupError } = await client.storage.from(BUCKET).remove(uploadedPaths);
+        if (cleanupError) console.warn("Nettoyage des fichiers incomplet :", cleanupError.message);
+      }
+      console.error("Erreur publication :", error);
+      say(publishMessage, "Échec de l'envoi : " + (error.message || "vérifie les réglages Supabase."));
+    } finally {
+      publishButton.disabled = false;
+      publishButton.textContent = "ENVOYER POUR VALIDATION";
+    }
+  }
+
+  $("signUpButton").addEventListener("click", signUp);
+  $("signInButton").addEventListener("click", signIn);
+  signOutButton.addEventListener("click", signOut);
+  mediaInput.addEventListener("change", updatePreview);
+  coverInput.addEventListener("change", updatePreview);
+  publicationForm.addEventListener("submit", submitPublication);
+
+  if (!validConfig()) {
+    say(authMessage, "Configuration Supabase manquante : ajoute l'URL et la clé publishable dans le script en bas du fichier.");
+    mediaGrid.innerHTML = '<div class="empty-state">La galerie sera disponible après la configuration Supabase.</div>';
+    return;
+  }
+  if (!window.supabase || !window.supabase.createClient) {
+    say(authMessage, "La bibliothèque Supabase n'a pas pu être chargée. Recharge la page.");
+    return;
+  }
+
+  client = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+  client.auth.getSession().then(({ data, error }) => {
+    if (error) console.error("Session :", error.message);
+    showSession(data ? data.session : null);
+  });
+  client.auth.onAuthStateChange((_event, session) => {
+    showSession(session);
+  });
+  loadGallery();
 })();
 </script>
-
 </body>
 </html>
-
