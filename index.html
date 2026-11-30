@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -500,8 +499,15 @@ footer span {
     <div>DEDIBOOBZ & DEDICUISSE</div>
 </footer>
 
-
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
+    const SUPABASE_URL = "https://ucmnrajysgugrtwqjgme.supabase.co/rest/v1/";
+const SUPABASE_KEY = "sb_publishable_LQHrx9LXymqKBelgQuJUjg_eJ9nYy-9";
+
+const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+);
 (() => {
     const form = document.getElementById('publicationForm');
     const mediaInput = document.getElementById('mediaFile');
